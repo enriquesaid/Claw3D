@@ -60,7 +60,6 @@ function FramedPicture({
   );
 }
 
-
 function BrazilFlagArt() {
   return (
     <>
